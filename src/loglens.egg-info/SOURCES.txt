@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/loglens/__init__.py
+src/loglens/analyzer.py
+src/loglens/cli.py
+src/loglens/normalizer.py
+src/loglens.egg-info/PKG-INFO
+src/loglens.egg-info/SOURCES.txt
+src/loglens.egg-info/dependency_links.txt
+src/loglens.egg-info/entry_points.txt
+src/loglens.egg-info/top_level.txt
+tests/test_basic.py
